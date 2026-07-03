@@ -5,7 +5,7 @@ I specialize in building high-performance, production-ready mobile applications 
 
 ---
 
-### 🛠️ Core Tech Stack & Expertise
+### Core Tech Stack & Expertise
 
 *   **Mobile Framework:** React Native (New Architecture, Fabric, Turbo Modules), Expo Ecosystem
 *   **Languages:** JavaScript (ES6+), TypeScript, Objective-C / Swift (iOS), Java / Kotlin (Android)
@@ -14,15 +14,6 @@ I specialize in building high-performance, production-ready mobile applications 
 *   **Testing:** Jest, Detox (E2E Testing), React Native Testing Library
 
 ---
-### 📊 GitHub Metrics & Insights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thantsinwindev&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thantsinwindev&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### 🤝 Let's Connect
-*   💬 **Ask me about:** React Native performance, custom native modules, and CI/CD pipelines.
-*   📫 **Email:** `thantsinwin.dev@gmail.com`
+### Let's Connect
+*   **Ask me about:** React Native performance, custom native modules, and CI/CD pipelines.
+*   **Email:** `thantsinwin.dev@gmail.com`
